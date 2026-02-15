@@ -108,7 +108,7 @@ export default function CheckoutPage() {
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           className="text-6xl font-extrabold
-                     bg-gradient-to-r from-purple-400 to-green-400
+                     bg-linear-to-r from-purple-400 to-green-400
                      text-transparent bg-clip-text"
         >
           Order Placed 🎉
@@ -143,7 +143,7 @@ export default function CheckoutPage() {
 
       <h1
         className="text-6xl font-extrabold mt-10 mb-16
-        bg-gradient-to-r from-purple-400 to-green-400
+        bg-linear-to-r from-purple-400 to-green-400
         text-transparent bg-clip-text"
       >
         Checkout

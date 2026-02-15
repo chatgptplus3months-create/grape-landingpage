@@ -12,20 +12,17 @@ export async function POST(req: Request) {
     }
 
     const data = await req.json();
-    // Generate Order ID
+
+    // Generate Order ID (keep only once)
     const orderId =
       "GRP-" +
       new Date().getFullYear() +
       "-" +
       Math.floor(1000 + Math.random() * 9000);
-    console.log("Order data:", data); // DEBUG LINE
+
+    console.log("Order data:", data);
 
     const { name, email, grade, items, total } = data;
-    const orderId =
-      "GRP-" +
-      new Date().getFullYear() +
-      "-" +
-      Math.floor(1000 + Math.random() * 9000);
 
     const order = {
       orderId,
